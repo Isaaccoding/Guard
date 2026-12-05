@@ -1,0 +1,44 @@
+{
+  "name": "Guard builds",
+  "identifier": "com.isaaccoding.guard.source",
+  "subtitle": "Unsigned Guard IPAs, one per build.",
+  "description": "Every published Guard build, ready for AltStore or SideStore to sign with your own Apple ID. Guard is a Safari content blocker for known adult sites, adult-only domains, and explicit URL terms.",
+  "iconURL": "https://raw.githubusercontent.com/Isaaccoding/Guard/main/assets/guard-icon-1024.png",
+  "headerURL": "https://raw.githubusercontent.com/Isaaccoding/Guard/main/assets/guard-header.png",
+  "website": "https://github.com/Isaaccoding/Guard",
+  "tintColor": "#22D3A6",
+  "featuredApps": [
+    "com.biolearn.BiologyApp"
+  ],
+  "apps": [
+    {
+      "name": "Guard",
+      "bundleIdentifier": "com.biolearn.BiologyApp",
+      "developerName": "Isaac (@madebyIsaac)",
+      "subtitle": "A Safari content blocker for adult content.",
+      "localizedDescription": "Guard blocks known adult sites and their subdomains, the .xxx, .porn, .adult, and .sex domains, and explicit terms in page and resource URLs. It shows whether its Safari extension is enabled, validates the bundled rules, and can reload them after an update. It is a Safari content blocker, not a system-wide filter, and cannot inspect images on sites that do not use a blocked address, native apps, or other browsers.",
+      "iconURL": "https://raw.githubusercontent.com/Isaaccoding/Guard/main/assets/guard-icon-1024.png",
+      "tintColor": "#22D3A6",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "9.0",
+          "buildVersion": "1",
+          "marketingVersion": "9.0 (1)",
+          "date": "2026-12-05T13:52:15Z",
+          "localizedDescription": "Added: Add a Safari content blocker with 374 rules for adult domains, adult-only TLDs, and explicit URL terms.\nAdded: Add an in-app status check and rule reload action.\nChanged: Replace BioLearn in the AltStore source with Guard, using the same bundle identifier.",
+          "downloadURL": "https://github.com/Isaaccoding/Guard/releases/download/v9.0-b1/Guard.ipa",
+          "size": 732001,
+          "minOSVersion": "17.0",
+          "sha256": "01459982f441062110933e09e21b01e20299f1a7ffd80aad5c50fb45ca85dad1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
