@@ -4,7 +4,7 @@
   "subtitle": "Unsigned Guard IPAs, one per build.",
   "description": "Every published Guard build, ready for AltStore or SideStore to sign with your own Apple ID. Guard is a Safari content blocker for known adult sites, adult-only domains, and explicit URL terms.",
   "iconURL": "https://raw.githubusercontent.com/Isaaccoding/Guard/main/assets/guard-icon-1024.png",
-  "headerURL": "https://raw.githubusercontent.com/Isaaccoding/Guard/main/assets/guard-header.png",
+  "headerURL": "https://raw.githubusercontent.com/Isaaccoding/Guard/main/assets/guard-header-3x2.png",
   "website": "https://github.com/Isaaccoding/Guard",
   "tintColor": "#22D3A6",
   "featuredApps": [
