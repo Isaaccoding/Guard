@@ -1,3 +1,5 @@
+> **AltStore source retired.** Guard is no longer listed in its AltStore source. The restored BioLearn source is `https://raw.githubusercontent.com/Isaaccoding/biolearn/main/altstore.json`.
+
 <div align="center">
 
 <img src="assets/guard-icon-1024.png" width="112" alt="Guard app icon">
